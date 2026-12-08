@@ -6,6 +6,8 @@ This repository provides the experimental evidence and public implementation pac
 
 The paper implementation is `src/physical_mf_pipeline/stage1/`. It contains the recovered forward model, iterative reconstructor, strict checkpoint loader, and recovery validator for `physical_mf_best.pth`. Supporting modules for motion, PSF generation, NAFNet initialization, and dataset loading remain under `src/physical_mf_pipeline/`.
 
+The recovered paper-era checkpoint is provided at `weights/physical_mf_best.pth`. It is loaded strictly by `src/physical_mf_pipeline/stage1/loader.py` and requires the frozen NAFNet initializer specified by the evaluation command.
+
 ## 2. Supplementary Experiments
 
 ### 2.1 Corrupted-frame Robustness
