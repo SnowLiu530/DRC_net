@@ -108,7 +108,7 @@ Every sample is a temporally ordered five-frame input sequence, \(\{I_t\}_{t=1}^
 Target-centred crops are organised into five-frame sequences. The target height is approximately \(h_{\rm tar}=0.5H\), where \(H=256\) is the cropped-image height. For each sequence, we sample
 
 $$
-\eta_A \sim \operatorname{Unif}(0.35,0.65), \qquad
+\eta_A \sim \mathrm{Unif}(0.35,0.65), \qquad
 D_{\rm Airy}=\frac{h_{\rm tar}}{\eta_A}, \qquad
 \rho_0=\frac{D_{\rm Airy}}{2}.
 $$
@@ -118,9 +118,9 @@ Here \(D_{\rm Airy}\) is the simulated Airy-disk diameter and \(\rho_0\) is its 
 For annotated target-centre displacement \(\Delta\mathbf c_t=(\Delta c_{x,t},\Delta c_{y,t})\), a unit-sum directional motion kernel \(h_{M,t}\) uses
 
 $$
-\phi_t=\operatorname{atan2}(\Delta c_{y,t},\Delta c_{x,t}),\qquad
-\ell_t=\max\!\left\{1,\operatorname{round}\!\left(\beta\lVert\Delta\mathbf c_t\rVert_2\right)\right\},
-\quad \beta\sim\operatorname{Unif}(0.3,0.7).
+\phi_t=\mathrm{atan2}(\Delta c_{y,t},\Delta c_{x,t}),\qquad
+\ell_t=\max\!\left\{1,\mathrm{round}\!\left(\beta\lVert\Delta\mathbf c_t\rVert_2\right)\right\},
+\quad \beta\sim\mathrm{Unif}(0.3,0.7).
 $$
 
 The corresponding HQ frame is degraded as
