@@ -119,7 +119,7 @@ For annotated target-centre displacement \(\Delta\mathbf c_t=(\Delta c_{x,t},\De
 
 $$
 \phi_t=\mathrm{atan2}(\Delta c_{y,t},\Delta c_{x,t}),\qquad
-\ell_t=\max\!\left\{1,\mathrm{round}\!\left(\beta\lVert\Delta\mathbf c_t\rVert_2\right)\right\},
+\ell_t=\max\{1,\mathrm{round}(\beta\|\Delta\mathbf c_t\|_2)\},
 \quad \beta\sim\mathrm{Unif}(0.3,0.7).
 $$
 
@@ -168,13 +168,13 @@ The physical-data workflow is: (1) synchronously record paired HQ/LQ frames; (2)
 
 The shared PSF is estimated on the resampled HQ grid. Let \(\widetilde I_t=\mathcal R_{\rm LQ\to HQ}(I_t^{\rm raw})\) denote the resampled and registered LQ observation. Since the reconstructed image \(X^{(k)}\) and \(\widetilde I_t\) share the same sampling grid, physical reprojection at stage \(k\) only requires applying the estimated inter-frame motion and shared PSF convolution:
 
-\[
+$$
 \widehat I_t^{(k)} = \mathcal H_{\widehat h}\left(\mathcal W_{\widehat m_t}(X^{(k)})\right),
-\]
+$$
 
-\[
+$$
 r_t^{(k)} = \widetilde I_t - \widehat I_t^{(k)}.
-\]
+$$
 
 #### 4.2.1 Public Self-collected Example
 
