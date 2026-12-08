@@ -1,0 +1,19 @@
+# Raw data, private checkpoints, and generated outputs
+data/
+datasets/
+checkpoints/
+weights/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.npy
+*.npz
+
+# Local metadata and generated caches
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

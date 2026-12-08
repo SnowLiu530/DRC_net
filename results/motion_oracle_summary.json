@@ -1,0 +1,44 @@
+{
+  "oracle_reconstruction": {
+    "flow_aircraft": {
+      "count": 114,
+      "psnr_mean": 18.665406825249654,
+      "psnr_median": 19.29542636871338,
+      "edge_psnr_mean": 18.519693943492154
+    },
+    "flow_background": {
+      "count": 114,
+      "psnr_mean": 18.510784851877315,
+      "psnr_median": 19.225756645202637,
+      "edge_psnr_mean": 18.349703968616954
+    },
+    "pcse": {
+      "count": 114,
+      "psnr_mean": 18.393677121714543,
+      "psnr_median": 19.029982566833496,
+      "edge_psnr_mean": 18.230357580017625
+    },
+    "zero": {
+      "count": 114,
+      "psnr_mean": 18.3943227466784,
+      "psnr_median": 19.025959968566895,
+      "edge_psnr_mean": 18.22786511454666
+    }
+  },
+  "clean_anchor": {
+    "observable_frame_count": 339,
+    "observable_sequence_count": 96,
+    "shift_error_median_px": 2.702915906906128,
+    "shift_error_p90_px": 11.88841438293457,
+    "angle_error_median_deg": 0.3825642764568329,
+    "amplitude_ratio_median": 0.13544544071283393,
+    "direction_error_median_deg": 43.88873822666868,
+    "sequence_pass_rate": 0.0
+  },
+  "gates": {
+    "oracle_psnr_gain_db": 0.2717297035351116,
+    "oracle_edge_psnr_gain_db": 0.2893363634745292,
+    "oracle_gate_pass": true,
+    "anchor_gate_pass": false
+  }
+}

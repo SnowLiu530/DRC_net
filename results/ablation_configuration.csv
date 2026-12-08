@@ -1,0 +1,6 @@
+variant,phase_prior_pp,dynamic_reliability_dr,feature_aggregation_fa,data_consistency_dc,weighting_description
+Uniform weights,×,×,√,√,All frames receive equal weight.
+PP-only,√,×,√,√,Fixed phase-prior weights.
+FA-only,√,√,√,×,Dynamic weights are applied only in feature aggregation.
+DC-only,√,√,×,√,Dynamic weights are applied only in data consistency.
+Full DRC-Net,√,√,√,√,Dynamic weights are applied in both paths.

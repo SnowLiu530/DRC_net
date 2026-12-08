@@ -1,0 +1,5 @@
+condition,metric,pp_only_fixed_phase,full_drc_net,full_gain
+clean,PSNR,21.0823,21.0826,0.0003
+stress,PSNR,20.5515,21.0878,0.5364
+stress,SSIM,0.8188,0.8432,0.0244
+stress,Edge-F1,0.8586,0.8722,0.0136
